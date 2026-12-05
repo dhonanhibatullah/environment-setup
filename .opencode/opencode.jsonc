@@ -1,0 +1,8 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Allow every action on every resource without prompting, including
+  // reads of .env files, edits outside the project, shell commands, etc.
+  "permissions": [
+    { "action": "*", "resource": "*", "effect": "allow" }
+  ]
+}
